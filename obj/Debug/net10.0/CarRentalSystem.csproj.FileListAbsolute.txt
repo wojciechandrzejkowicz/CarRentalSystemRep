@@ -1,0 +1,14 @@
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\bin\Debug\net10.0\CarRentalSystem.exe
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\bin\Debug\net10.0\CarRentalSystem.deps.json
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\bin\Debug\net10.0\CarRentalSystem.runtimeconfig.json
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\bin\Debug\net10.0\CarRentalSystem.dll
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\bin\Debug\net10.0\CarRentalSystem.pdb
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.AssemblyInfoInputs.cache
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.AssemblyInfo.cs
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.csproj.CoreCompileInputs.cache
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.dll
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\refint\CarRentalSystem.dll
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.pdb
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\CarRentalSystem.genruntimeconfig.cache
+C:\Users\ejsmo\Zaawansowane Programowanie Obiektowe\CarRentalSystem\obj\Debug\net10.0\ref\CarRentalSystem.dll
